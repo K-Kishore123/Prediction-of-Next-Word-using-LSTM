@@ -1,0 +1,1 @@
+Optional corpus file: `data/corpus.txt` (UTF-8 plain text). Use text you own or have permission to use. The demo corpus is embedded in the training script; do not commit private or copyrighted corpora.
